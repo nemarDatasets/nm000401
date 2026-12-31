@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Subthalamic local field potentials during the balloon analogue risk task (Pearson et al., 2017): Parkinson's disease DBS surgery (derivative: decimated LFP)",
-  "description": "Intraoperative subthalamic nucleus (STN) local field potential recordings from patients with Parkinson's disease undergoing deep brain stimulation implantation while performing a self-paced balloon analogue risk task. This derivative release repackages the decimated 200 Hz LFP from 17 recordings in 14 patients into BIDS iEEG format, with behavioural and artifact-censoring tables as events. It supports analysis of neural activity preceding impulsive and risky choices.",
-  "methods_description": "Recordings were made at Duke University Medical Center with a Plexon MAP system and FHC Guideline 4000, using single tungsten microelectrodes or a 32-channel Pt/Ir microwire array. LFP was acquired at 1 kHz and decimated to 200 Hz. Spikes were sorted offline with WaveClus. Participants performed the balloon analogue risk task during STN localisation.",
+  "description": "Intraoperative subthalamic nucleus (STN) local field potential recordings from 14 patients with Parkinson's disease undergoing deep brain stimulation implantation at Duke University Medical Center while they performed a self-paced balloon analogue risk task (BART). The recordings used single microelectrodes and, in a subset of sessions, 32-channel microwire arrays. This derivative repackages the decimated LFP (200 Hz, or 250 Hz in four recordings) in BrainVision format, with behavioural and artifact-censoring tables stored as events.",
+  "methods_description": "LFP was recorded intraoperatively with a Plexon MAP system and FHC Guideline 4000, sampled at 1 kHz and decimated to 200 Hz. Single tungsten microelectrodes were used for STN localisation, and in 7 datasets a 32-channel Pt/Ir microwire array was advanced into the STN. Spikes were sorted offline with WaveClus. Patients played a self-paced balloon analogue risk task during the surgery.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -15,15 +15,10 @@
   },
   "keywords": [
     {
-      "term": "intracranial EEG"
+      "term": "subthalamic nucleus"
     },
     {
       "term": "local field potential"
-    },
-    {
-      "term": "Subthalamic Nucleus",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
     },
     {
       "term": "Deep Brain Stimulation",
@@ -38,6 +33,9 @@
     },
     {
       "term": "balloon analogue risk task"
+    },
+    {
+      "term": "intracranial EEG"
     }
   ],
   "related_identifiers": [
@@ -92,8 +90,7 @@
     ".py",
     ".tsv",
     ".vhdr",
-    ".vmrk",
-    ".yml"
+    ".vmrk"
   ],
-  "source_hash": "4ac44db400a79d44945d716215f1e76d3b720ff0947ab91b5683e96cbdd766fd"
+  "source_hash": "bf42d8aa1ff7de34d9b0efa800dd39c84fc91060ecc59f439bcc892f321b8fa6"
 }
